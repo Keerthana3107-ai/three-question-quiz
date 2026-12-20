@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Three-Question Quiz</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="quiz-card">
+    <header class="quiz-header">
+      <h1>Three-question quiz</h1>
+    </header>
+
+    <section id="quiz-body" aria-live="polite">
+      <p id="progress" class="progress"></p>
+      <h2 id="question" class="question"></h2>
+      <div id="answers" class="answers"></div>
+      <p id="feedback" class="feedback" role="status" aria-live="polite"></p>
+      <div class="actions">
+        <button id="next" class="btn btn-primary" type="button">Next</button>
+      </div>
+    </section>
+
+    <section id="result" class="result" hidden>
+      <h2>Quiz complete</h2>
+      <p id="score" class="score"></p>
+      <p id="result-message" class="result-message"></p>
+      <div class="actions">
+        <button id="restart" class="btn btn-primary" type="button">Restart Quiz</button>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
